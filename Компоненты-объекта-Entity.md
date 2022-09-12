@@ -1,5 +1,3 @@
-# Компоненты объекта Entity
-
 ### AnimationComponent
 ### PhysicsComponent
 ### ControllerComponent
